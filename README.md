@@ -127,6 +127,7 @@ This README currently includes **285 ToolsFam tools** grouped by category. For t
 - [NanoID Generator](https://toolsfam.com/tools/nanoid-generator) - Generate Nano IDs with length, alphabet presets, batch output and downloads.
 - [CSS Clamp Generator](https://toolsfam.com/tools/css-clamp-generator) - Create CSS clamp() expressions for fluid responsive typography and spacing.
 - [Tailwind Color Converter](https://toolsfam.com/tools/tailwind-color-converter) - Convert HEX colors into RGB channels and Tailwind-ready CSS variable snippets.
+- [Device Tool Shed Keyboard Test](https://devicetoolshed.com/keyboard-test/) - Watch which physical keys and combinations a browser receives on the connected keyboard.
 
 ## Code Playgrounds
 
