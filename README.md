@@ -251,6 +251,7 @@ This README currently includes **285 ToolsFam tools** grouped by category. For t
 - [Compress Image to 200KB](https://toolsfam.com/tools/compress-image-to-200kb) - Reduce an image toward a 200KB target.
 - [Compress Image to 500KB](https://toolsfam.com/tools/compress-image-to-500kb) - Reduce an image toward a 500KB target.
 - [Crop Image](https://toolsfam.com/tools/crop-image) - Crop images by pixel area for thumbnails and previews.
+- [LobbyClip photo layout](https://www.lobbyclip.com/#studio) - Combine two photos into a free local branded PNG board without signup; separate AI video generation is paid.
 
 ## SEO & Web Tools
 
